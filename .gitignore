@@ -1,0 +1,27 @@
+# Python compiled files
+*.pyc
+__pycache__/
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Database files
+db.sqlite3
+
+# Sensitive information
+.env
+local_settings.py
+
+# Media and static files (if generated/uploaded)
+media/
+static/
+
+# # IDE specific files
+# .vscode/
+# .idea/
+# *.swp
+
+# Log files
+*.log
